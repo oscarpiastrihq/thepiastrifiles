@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oscar Piastri — Achievements | The Piastri Files</title>
+<style>
+:root{
+  --bg:#090a0b;--panel:#111315;--panel2:#171a1d;--line:#292d31;
+  --text:#f2f3f4;--muted:#9da3a9;--orange:#ff8000;--orange2:#ff9a2f;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.topline{height:3px;background:linear-gradient(90deg,#ff8000,#ffb15c,#ff8000)}
+header{position:sticky;top:0;z-index:10;background:rgba(9,10,11,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:var(--max);margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.brand span{color:var(--orange)}
+nav{display:flex;gap:23px;flex-wrap:wrap}
+nav a{font-size:11px;color:#c3c7ca;letter-spacing:.12em;text-transform:uppercase}
+nav a:hover{color:var(--orange)}
+.wrap{max-width:var(--max);margin:auto;padding:0 24px}
+.hero{padding:76px 0 58px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero:after{content:"81";position:absolute;right:3%;top:-75px;font-size:clamp(230px,35vw,470px);font-weight:900;line-height:1;color:rgba(255,128,0,.055);pointer-events:none}
+.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);font-weight:700}
+h1{font-size:clamp(42px,7vw,84px);line-height:.95;letter-spacing:-.055em;margin:17px 0 14px;text-transform:uppercase;max-width:760px}
+.hero-sub{font-size:15px;color:#c0c5c9;max-width:560px}
+.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:30px;color:var(--muted);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.hero-meta b{color:var(--text);font-weight:700}
+.section{padding:60px 0;border-bottom:1px solid var(--line)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}
+.kicker{color:var(--orange);font-size:10px;letter-spacing:.18em;font-weight:700;text-transform:uppercase}
+h2{font-size:clamp(24px,3vw,36px);letter-spacing:-.035em;text-transform:uppercase;margin:7px 0 0}
+.section-note{color:var(--muted);font-size:12px;max-width:360px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);padding:23px 21px;min-height:130px;position:relative;overflow:hidden}
+.stat:after{content:"";position:absolute;left:0;bottom:0;width:36px;height:2px;background:var(--orange)}
+.stat-num{font-size:clamp(34px,5vw,54px);font-weight:800;letter-spacing:-.06em;color:var(--orange);line-height:1}
+.stat-label{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c0c5c9;margin-top:13px}
+.stat-sub{font-size:11px;color:var(--muted);margin-top:4px}
+.titles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.title-card{background:var(--panel);border:1px solid var(--line);min-height:270px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.title-visual{height:155px;background:radial-gradient(circle at 70% 20%,rgba(255,128,0,.24),transparent 40%),linear-gradient(135deg,#22272b,#101214);display:flex;align-items:center;justify-content:center;position:relative}
+.title-visual:before{content:"";position:absolute;width:130px;height:130px;border:1px solid rgba(255,128,0,.28);border-radius:50%}
+.title-visual strong{font-size:68px;letter-spacing:-.08em;color:var(--orange);z-index:1}
+.title-body{padding:18px 20px 20px}
+.title-year{font-size:10px;color:var(--orange);letter-spacing:.16em;font-weight:700}
+.title-name{font-size:17px;font-weight:800;text-transform:uppercase;margin-top:5px}
+.title-caption{font-size:11px;color:var(--muted);margin-top:5px}
+.timeline{position:relative;margin-left:8px}
+.timeline:before{content:"";position:absolute;left:71px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--orange),#45494d)}
+.event{display:grid;grid-template-columns:55px 1fr;gap:34px;padding:0 0 28px;position:relative}
+.event:last-child{padding-bottom:0}
+.year{font-size:14px;font-weight:800;color:var(--orange);padding-top:2px}
+.event-content{position:relative;background:var(--panel);border:1px solid var(--line);padding:17px 20px}
+.event-content:before{content:"";position:absolute;left:-40px;top:22px;width:9px;height:9px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px rgba(255,128,0,.12)}
+.event-title{font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.event-text{font-size:12px;color:#b7bdc2;margin-top:6px}
+.tag{display:inline-block;margin-top:10px;padding:4px 8px;border:1px solid rgba(255,128,0,.4);color:var(--orange);font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.record-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.record{background:var(--panel);border:1px solid var(--line);padding:19px 20px;display:flex;gap:16px;align-items:flex-start}
+.record-mark{font-size:22px;color:var(--orange);font-weight:900;line-height:1}
+.record h3{font-size:13px;text-transform:uppercase;margin:0;letter-spacing:.04em}
+.record p{font-size:11px;color:var(--muted);margin:6px 0 0}
+.season-table{width:100%;border-collapse:collapse;background:var(--panel);font-size:12px}
+.season-table th{text-align:left;color:var(--orange);font-size:9px;letter-spacing:.14em;text-transform:uppercase;background:#171a1d}
+.season-table th,.season-table td{padding:14px 16px;border-bottom:1px solid var(--line)}
+.season-table td{color:#d3d6d9}
+.season-table td:first-child{font-weight:800;color:#fff}
+.season-table tr:last-child td{border-bottom:0}
+.status{color:var(--muted);font-size:10px}
+.sources{display:flex;flex-wrap:wrap;gap:9px}
+.sources a{border:1px solid var(--line);padding:9px 12px;color:#c6cbd0;font-size:10px;letter-spacing:.06em}
+.sources a:hover{border-color:var(--orange);color:var(--orange)}
+footer{padding:28px 24px;color:#737a80;font-size:10px;letter-spacing:.08em;text-align:center;text-transform:uppercase}
+@media(max-width:760px){
+ .nav{align-items:flex-start;flex-direction:column}.nav nav{gap:13px}
+ .hero{padding:55px 0 42px}.stats{grid-template-columns:repeat(2,1fr)}
+ .titles{grid-template-columns:1fr}.title-card{min-height:230px}.title-visual{height:125px}
+ .section-head{align-items:flex-start;flex-direction:column}.record-grid{grid-template-columns:1fr}
+ .timeline:before{left:55px}.event{grid-template-columns:42px 1fr;gap:28px}
+ .event-content:before{left:-34px}.season-table{font-size:10px}.season-table th,.season-table td{padding:11px 8px}
+}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="nav">
+    <a class="brand" href="#"><span>THE</span> PIASTRI FILES</a>
+    <nav>
+      <a href="#overview">Overview</a><a href="#titles">Titles</a><a href="#milestones">Milestones</a><a href="#records">Records</a><a href="#seasons">Seasons</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Career archive / 81</div>
+    <h1>Oscar Piastri<br><span style="color:var(--orange)">Achievements</span></h1>
+    <p class="hero-sub">From junior racing champion to Formula One race winner. A record of titles, milestones and defining moments across Oscar Piastri’s career.</p>
+    <div class="hero-meta"><span><b>03</b> consecutive junior titles</span><span><b>2019–2021</b> junior championship run</span><span><b>McLaren</b> Formula One</span></div>
+  </div>
+</section>
+
+<section class="section" id="overview">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">01 / Career at a glance</div><h2>The numbers</h2></div><p class="section-note">Selected milestones with a clear season or championship reference.</p></div>
+  <div class="stats">
+    <div class="stat"><div class="stat-num">03</div><div class="stat-label">Consecutive junior titles</div><div class="stat-sub">2019 · 2020 · 2021</div></div>
+    <div class="stat"><div class="stat-num">03</div><div class="stat-label">Junior championships</div><div class="stat-sub">Eurocup · FIA F3 · FIA F2</div></div>
+    <div class="stat"><div class="stat-num">02</div><div class="stat-label">McLaren constructors' titles</div><div class="stat-sub">2024 · 2025</div></div>
+    <div class="stat"><div class="stat-num">07</div><div class="stat-label">F1 wins in one season</div><div class="stat-sub">2025 season</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="titles">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">02 / Junior championships</div><h2>Three years. Three titles.</h2></div><p class="section-note">The defining sequence of Oscar’s junior single-seater career.</p></div>
+  <div class="titles">
+    <article class="title-card"><div class="title-visual"><strong>19</strong></div><div class="title-body"><div class="title-year">2019 · CHAMPION</div><div class="title-name">Formula Renault Eurocup</div><div class="title-caption">First major international single-seater championship title.</div></div></article>
+    <article class="title-card"><div class="title-visual"><strong>20</strong></div><div class="title-body"><div class="title-year">2020 · CHAMPION</div><div class="title-name">FIA Formula 3</div><div class="title-caption">Won the FIA Formula 3 Championship in his rookie season.</div></div></article>
+    <article class="title-card"><div class="title-visual"><strong>21</strong></div><div class="title-body"><div class="title-year">2021 · CHAMPION</div><div class="title-name">FIA Formula 2</div><div class="title-caption">Completed three consecutive championship-winning seasons.</div></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="milestones">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">03 / Career timeline</div><h2>Formula One milestones</h2></div><p class="section-note">Selected career milestones, not a complete race-by-race results list.</p></div>
+  <div class="timeline">
+    <div class="event"><div class="year">2023</div><div class="event-content"><div class="event-title">Formula One debut</div><div class="event-text">Made his Formula One debut with McLaren. Scored his first Grand Prix podium at the Japanese Grand Prix and claimed his first Sprint victory in Qatar.</div><span class="tag">Rookie season</span></div></div>
+    <div class="event"><div class="year">2024</div><div class="event-content"><div class="event-title">First Grand Prix victories</div><div class="event-text">Secured his first Formula One Grand Prix win in Hungary, followed by victory in Azerbaijan. Helped McLaren win the Constructors’ Championship.</div><span class="tag">First GP wins</span></div></div>
+    <div class="event"><div class="year">2025</div><div class="event-content"><div class="event-title">Breakthrough season</div><div class="event-text">Achieved his first Formula One pole position in China, recorded seven Grand Prix victories and finished third in the Drivers’ Championship. McLaren retained the Constructors’ title.</div><span class="tag">Seven Grand Prix wins</span></div></div>
+    <div class="event"><div class="year">2026</div><div class="event-content"><div class="event-title">Continuing the McLaren chapter</div><div class="event-text">Season results and final championship statistics to be completed from the official Formula 1 results archive.</div><span class="tag">Season archive</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="records">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">04 / Selected highlights</div><h2>Records & special achievements</h2></div><p class="section-note">Use only records with a clear definition and an official source attached.</p></div>
+  <div class="record-grid">
+    <article class="record"><div class="record-mark">01</div><div><h3>Three consecutive junior titles</h3><p>Won Formula Renault Eurocup, FIA Formula 3 and FIA Formula 2 in three successive seasons, 2019–2021.</p></div></article>
+    <article class="record"><div class="record-mark">02</div><div><h3>First Grand Prix victory</h3><p>Won the 2024 Hungarian Grand Prix, securing his first Formula One race victory.</p></div></article>
+    <article class="record"><div class="record-mark">03</div><div><h3>First pole position</h3><p>Secured his maiden Formula One pole position at the 2025 Chinese Grand Prix.</p></div></article>
+    <article class="record"><div class="record-mark">04</div><div><h3>2025 Dutch Grand Prix Grand Slam</h3><p>Won from pole, led every lap and set the fastest lap at Zandvoort.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="seasons">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">05 / Championship history</div><h2>Season overview</h2></div><p class="section-note">A high-level summary. Detailed practice, qualifying, Sprint and race data belong in the individual season pages.</p></div>
+  <div style="overflow-x:auto">
+  <table class="season-table">
+    <thead><tr><th>Season</th><th>Series</th><th>Team</th><th>Final result</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>2019</td><td>Formula Renault Eurocup</td><td>R-ace GP</td><td>Champion</td><td><span class="tag">Verified title</span></td></tr>
+      <tr><td>2020</td><td>FIA Formula 3</td><td>Prema Racing</td><td>Champion</td><td><span class="tag">Verified title</span></td></tr>
+      <tr><td>2021</td><td>FIA Formula 2</td><td>Prema Racing</td><td>Champion</td><td><span class="tag">Verified title</span></td></tr>
+      <tr><td>2023</td><td>Formula One</td><td>McLaren</td><td>9th</td><td><span class="status">F1 debut season</span></td></tr>
+      <tr><td>2024</td><td>Formula One</td><td>McLaren</td><td>4th</td><td><span class="status">2 Grand Prix wins</span></td></tr>
+      <tr><td>2025</td><td>Formula One</td><td>McLaren</td><td>3rd</td><td><span class="status">7 Grand Prix wins</span></td></tr>
+      <tr><td>2026</td><td>Formula One</td><td>McLaren</td><td>To be confirmed</td><td><span class="status">Complete from official season standings</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="sources">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">06 / Research notes</div><h2>Sources & verification</h2></div><p class="section-note">Official sources should be linked to individual claims wherever possible.</p></div>
+  <div class="sources">
+    <a href="https://www.formula1.com/" target="_blank" rel="noopener">FORMULA 1</a>
+    <a href="https://www.fia.com/" target="_blank" rel="noopener">FIA</a>
+    <a href="https://www.mclaren.com/racing/" target="_blank" rel="noopener">McLAREN RACING</a>
+    <a href="https://oscarpiastri.com/" target="_blank" rel="noopener">OSCAR PIASTRI</a>
+  </div>
+  <p class="status" style="margin-top:18px">The Piastri Files is an independent fan archive. Not affiliated with Formula 1, FIA or McLaren.</p>
+ </div>
+</section>
+</main>
+<footer>THE PIASTRI FILES · OSCAR PIASTRI CAREER ARCHIVE · UNOFFICIAL FAN PROJECT</footer>
+</body>
+</html>
